@@ -1,0 +1,17 @@
+{
+  "slug": "VIctory-Belobug-AMD",
+  "repo_key": "local:VIctory-Belobug-AMD",
+  "name": "VIctory-Belobug-AMD",
+  "path": "./workspace/repos/VIctory-Belobug-AMD",
+  "branch": "main",
+  "dirty_count": 0,
+  "last_commit": "f4e5d6c Pulled latest Belobug/VIctory-Belobug-AMD (Today)",
+  "remotes": [
+    {
+      "name": "origin",
+      "url": "https://github.com/Belobug/VIctory-Belobug-AMD.git"
+    }
+  ],
+  "origin_url": "https://github.com/Belobug/VIctory-Belobug-AMD.git",
+  "size_mb": 3.6
+}
